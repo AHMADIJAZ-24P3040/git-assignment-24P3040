@@ -13,16 +13,17 @@ public class Student {
     public double average() {
         return marks;
     }
-public String grade() {
-if (average() >= 90) {
-    return "A";
-}
-    } else if (average() >= 80) {
-        return "B";
-    } else if (average() >= 70) {
-        return "C";
-    } else {
-        return "F";
+
+    public String grade() {
+
+        if (average() >= 90) {
+            return "A";
+        } else if (average() >= 80) {
+            return "B";
+        } else if (average() >= 70) {
+            return "C";
+        } else {
+            return "F";
+        }
     }
-}
 }
